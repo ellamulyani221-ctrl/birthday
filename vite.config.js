@@ -8,4 +8,4 @@ const base =
     ? `/${repositoryName}/`
     : '/';
 
-export default defineConfig({ base });
+export default defineConfig({ base: '/birthday/', });
